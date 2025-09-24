@@ -1,0 +1,115 @@
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg,  #153677, #4e0865);
+    padding: 10px
+}
+
+
+.todo-app {
+    width: 100%; /* take full length of the parent container*/
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto; /* space above and below the element and centers it horizontally*/
+    padding: 40px 30px 70px; /* padding on the top, left/right, bottom*/
+    border-radius: 10px /* rounds the corners of the element*/
+
+}
+
+.todo-app h2 {
+    color: #002675;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    
+}
+
+.todo-app h2 img{
+    width: 30px;
+    margin-left: 10px  
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px; 
+    background:#edeef0;
+    border-radius: 30px; 
+    padding-left: 20px;
+    margin-bottom: 20px;
+
+}
+
+input {
+    flex: 1; 
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-weight: 14px
+}
+
+button {
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    background: #ff5945;
+    color: #fff;
+    font-size: 16px; 
+    cursor: pointer;
+    border-radius: 40px
+}
+
+
+ul li {
+    list-style: none;         /* Removes default bullet points from list items */
+    font-size: 17px;          /* Sets the text size of each list item */
+    padding: 12px 8px 12px 50px; /* Adds space: top 12px, right 8px, bottom 12px, left 50px */
+    user-select: none;        /* Prevents the text from being selected by the user */
+    cursor: pointer;          /* Changes cursor to pointer (hand) when hovering */
+    position: relative;       /* Allows absolutely positioned child elements inside */
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;                      /* Position at the left edge */
+    top: 50%;                     /* Vertically center */
+    transform: translateY(-50%);  /* Adjust for perfect vertical centering */
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url('images/unchecked.png');
+    background-size: cover;
+    background-position: center;
+}
+
+ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+
+
+ul li.checked::before {
+    background-image: url('images/checked.png');
+     
+}
+
+ul li span {
+    position: absolute;
+    right: 0; 
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center
+    border-radius: 50%
+}
+
+ul li span:hover {
+    background: #edeef0;
+
+}
